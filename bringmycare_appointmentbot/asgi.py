@@ -1,5 +1,5 @@
 """
-ASGI config for drishti_appointmentbot project.
+ASGI config for bringmycare_appointmentbot project.
 
 It exposes the ASGI callable as a module-level variable named ``application``.
 
@@ -11,6 +11,6 @@ import os
 
 from django.core.asgi import get_asgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'drishti_appointmentbot.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'bringmycare_appointmentbot.settings')
 
 application = get_asgi_application()

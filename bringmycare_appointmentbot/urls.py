@@ -1,5 +1,5 @@
 """
-URL configuration for drishti_appointmentbot project.
+URL configuration for bringmycare_appointmentbot project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.0/topics/http/urls/
@@ -19,6 +19,6 @@ from django.urls import path
 from django.contrib import admin
 from django.urls import path, include
 urlpatterns = [
-    path('drishti_appointmentbot/admin/', admin.site.urls),
-    path("drishti_appointmentbot/api/",include("appointbotApp.urls")),
+    path('bringmycare_appointmentbot/admin/', admin.site.urls),
+    path("bringmycare_appointmentbot/api/",include("appointbotApp.urls")),
 ]

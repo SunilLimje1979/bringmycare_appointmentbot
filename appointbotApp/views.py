@@ -963,7 +963,7 @@ def fi_get_chat(request):
         # Get the JSON data from the request body
         json_data = request.body.decode('utf-8').strip()
         
-        url = 'https://drishtis.app/drishti_appointmentbotbot/api/get_chat_action/'
+        url = 'https://drishtis.app/bringmycare_appointmentbotbot/api/get_chat_action/'
 
         # Make a POST request using the requests library
         headers = {'Content-Type': 'application/json'}
